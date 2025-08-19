@@ -1,0 +1,84 @@
+body {
+  background: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.player-container {
+  background: rgba(255,255,255,0.05);
+  padding: 30px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.playlist {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 20px;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.playlist li {
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.playlist li:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.playlist li.active {
+  background: #1db954;
+  color: black;
+}
+
+.controls button {
+  font-size: 24px;
+  margin: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 50%;
+  background: #1db954;
+  color: black;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  transform: scale(1.2);
+}
+
+.progress-container {
+  width: 100%;
+  height: 5px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 5px;
+  margin: 10px 0;
+}
+
+.progress {
+  height: 5px;
+  background: #1db954;
+  width: 0%;
+  border-radius: 5px;
+}
+
+.volume-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
